@@ -1,13 +1,13 @@
 {
-  "latestVersion": "1.5.7",
-  "releaseDate": "2026-11-26",
+  "latestVersion": "1.5.8",
+  "releaseDate": "2026-12-28",
   "showNotification": true,
   "message": {
     "en": "New update available! Go to Updates section to download the latest APK.",
     "es": "¡Nueva actualización disponible! Ve a la sección Actualizaciones para descargar el último APK."
   },
   "changelog": {
-    "en": "New comic: Goku's day on Earth.",
-    "es": "Nuevo comic: Goku's day on Earth."
+    "en": "New comic: Gojo vs Toji Part1.",
+    "es": "Nuevo comic: Gojo vs Toji Part1."
   }
 }
